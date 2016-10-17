@@ -11,5 +11,5 @@ Currently Bugzkilla is available as Chrome extension (min version 34). To start 
 
 ###Usage.
 
-After installing the extension small button appears at your chrome extension panel:
+After installing the extension small button appears at your chrome extension panel: 
 ![Chrome icon](http://i64.tinypic.com/acfvuq.png)
