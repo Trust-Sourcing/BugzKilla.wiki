@@ -7,7 +7,7 @@ Bugzkilla has integration with [Assembla](https://app.assembla.com/). You can cr
 
 ###Installation.
 
-Currently Bugzkilla is available as Chrome extension (min version 34). To start using tool simply download folder ChromeExtension then load as unpacked extension into Chrome browser [link](https://developer.chrome.com/extensions/getstarted#unpacked).
+Currently Bugzkilla is available as Chrome extension (min version 34). To start using tool simply download folder ChromeExtension then load as unpacked extension into [Chrome browser](https://developer.chrome.com/extensions/getstarted#unpacked).
 
 ###Usage.
 
